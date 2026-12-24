@@ -1,0 +1,10 @@
+# пакети Node.js: відновлюються командою npm install
+node_modules/
+# тимчасові файли Wrangler
+.wrangler/
+# секрет: ключ сервісного акаунта lr1-api
+.dev.vars
+# паролі тестових користувачів check2.mjs
+.test-users.json
+# вивід перевірок для звіту
+results/

@@ -1,0 +1,9 @@
+{
+  "name": "lr1-patients",              // той самий Worker і та сама адреса, що в ЛР1
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  // Статичні файли з теки public: GET /login віддає public/login.html, код Worker для цього не потрібен.
+  "assets": { "directory": "./public" },
+  // apiKey вебзастосунку Firebase: не секрет; з ним Firebase перевіряє токен ідентичності.
+  "vars": { "FIREBASE_API_KEY": "AIzaSyCHXKK36tpkVcujMvZ9uHdqf4TuAu2-VpU" }
+}
