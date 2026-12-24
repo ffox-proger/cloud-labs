@@ -1,7 +1,7 @@
 # ЛР3. API ветеринарної клініки в контейнері
 
 - Романюк Іван Олександрович, група ПЗ-24-2, варіант В19
-- Адреса сервісу Render: https://<адреса>
+- Адреса сервісу Render: https://lr3-patients.onrender.com
 - Worker з ЛР2 для порівняння: https://lr1-patients.romaniuk-pz242.workers.dev
 - Платформа: Render Free (Docker), JavaScript, Google Cloud Firestore, Firebase Authentication, Remote Config
 
